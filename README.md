@@ -96,3 +96,5 @@ Sajikan bukti (*screenshot* beserta analisis teknisnya) untuk seluruh skenario b
 - **Kedalaman Analisis Laporan Kelompok (Tabel Pembagian Tugas), Jawaban 4 Pertanyaan, & Penutupan Wajib (*Deallocate* & *Reset Lab*):** 15%
 
 Kumpulkan laporan kelompok dalam format **PDF** (cantumkan link repo GitHub Organization serta tabel pembagian tugas & kontribusi PR tiap anggota di halaman awal) ke Google Drive menggunakan akun students UNNES pada folder **`UAS_Sesi1_KelompokX_NIMKetua_NamaKetua`** maksimal **1 hari** setelah sesi dimulai.
+
+Dikerjakan oleh : Sekar Ayu Qoirunisa
